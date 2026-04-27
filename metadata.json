@@ -1,0 +1,6 @@
+{
+  "name": "MyMemo",
+  "description": "A personal note-taking application using localStorage for data persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
